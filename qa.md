@@ -31,4 +31,4 @@ Status: rebuilt basic version for standalone GitHub Pages deployment.
 
 - PASS: Local desktop/mobile screenshot QA completed after mobile overflow fixes.
 - PASS: Local HTTP returned 200.
-- Pending: live GitHub Pages QA after deploy.
+- PASS: Live GitHub Pages returned 200 and live HTML contains business name, schema, canonical, map/contact block and OG image.
